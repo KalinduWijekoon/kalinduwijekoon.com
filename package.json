@@ -13,8 +13,8 @@
     "validate": "python3 scripts/validate_site.py"
   },
   "devDependencies": {
-    "astro": "^7.4.14",
-    "prettier": "^3.10.2",
+    "astro": "^7.5.3",
+    "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2"
   },
   "dependencies": {
